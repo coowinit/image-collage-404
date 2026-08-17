@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- Image Collage 404 v1.0.0 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="由网站缩略图组成的响应式交互式 404 页面。">
+  <title>图片拼贴 404</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="message-404" aria-labelledby="page-title">
+      <h1 id="page-title">哎呀，这个页面不见了。</h1>
+      <p>不如看看这些精选内容，也许其中正有你想找的。</p>
+    </section>
+
+    <section class="collage-404" aria-label="由网站图片组成的 404">
+      <div class="collage-ghost" aria-hidden="true">404</div>
+      <div id="collage" class="collage-404-images"></div>
+    </section>
+
+    <p class="back-home">
+      <a href="/">返回网站首页</a>
+    </p>
+  </main>
+</body>
+</html>
